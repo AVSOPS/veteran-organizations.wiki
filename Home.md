@@ -1,5 +1,9 @@
 # AVSOPS Veteran Organizations — Open Data
 
+<p align="center">
+  <img src="https://avsops.com/images/avsops-logo.png" alt="AVSOPS Logo" width="350">
+</p>
+
 **AVSOPS** is a 501(c)(3) nonprofit open data initiative that collects and publishes veteran service organization data from all 50 U.S. states so every veteran can find the help they've earned.
 
 This repository contains **12,000+ veteran service organizations** as open CSV data.
