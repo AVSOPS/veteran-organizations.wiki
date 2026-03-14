@@ -4,19 +4,42 @@ AVSOPS categorizes every veteran service organization by the **war era in which 
 
 ## The 11 War Periods
 
-| Slug | Name | Dates | Notable Organizations |
-|------|------|-------|----------------------|
-| `american-revolution` | American Revolution | 1775-1783 | DAR (Daughters of the American Revolution), SAR (Sons of the American Revolution) |
-| `war-of-1812` | War of 1812 | 1812-1815 | General Society of the War of 1812 |
-| `mexican-american-war` | Mexican-American War | 1846-1848 | Aztec Club of 1847 |
-| `civil-war` | Civil War | 1861-1865 | SUV (Sons of Union Veterans), MOLLUS, UDC |
-| `spanish-american-war` | Spanish-American War | 1898 | VFW (Veterans of Foreign Wars) |
-| `world-war-1` | World War I | 1914-1918 | American Legion, DAV, FRA |
-| `world-war-2` | World War II | 1939-1945 | AMVETS, JWV (Jewish War Veterans) |
-| `korean-war` | Korean War | 1950-1953 | KWVA (Korean War Veterans Association) |
-| `vietnam-war` | Vietnam War | 1955-1975 | VVA (Vietnam Veterans of America) |
-| `gulf-war` | Gulf War | 1990-1991 | — |
-| `war-on-terror` | War on Terror | 2001-Present | IAVA, WWP (Wounded Warrior Project) |
+<table>
+<tr>
+<td align="center" width="120"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-american-revolution-icon_512x512.png" width="80"><br><strong>American Revolution</strong><br><code>american-revolution</code><br>1775-1783</td>
+<td align="center" width="120"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-war-of-1812-icon_512x512.png" width="80"><br><strong>War of 1812</strong><br><code>war-of-1812</code><br>1812-1815</td>
+<td align="center" width="120"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-mexican-american-war-icon_512x512.png" width="80"><br><strong>Mexican-American War</strong><br><code>mexican-american-war</code><br>1846-1848</td>
+<td align="center" width="120"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-civil-war-icon_512x512.png" width="80"><br><strong>Civil War</strong><br><code>civil-war</code><br>1861-1865</td>
+</tr>
+<tr>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-spanish-american-war-icon_512x512.png" width="80"><br><strong>Spanish-American War</strong><br><code>spanish-american-war</code><br>1898</td>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-world-war-1-icon_512x512.png" width="80"><br><strong>World War I</strong><br><code>world-war-1</code><br>1914-1918</td>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-world-war-2-icon_512x512.png" width="80"><br><strong>World War II</strong><br><code>world-war-2</code><br>1939-1945</td>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-korean-war-icon_512x512.png" width="80"><br><strong>Korean War</strong><br><code>korean-war</code><br>1950-1953</td>
+</tr>
+<tr>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-vietnam-war-icon_512x512.png" width="80"><br><strong>Vietnam War</strong><br><code>vietnam-war</code><br>1955-1975</td>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-gulf-war-icon_512x512.png" width="80"><br><strong>Gulf War</strong><br><code>gulf-war</code><br>1990-1991</td>
+<td align="center"><img src="https://avsops.com/images/wars/icons_wars/AVSOPS-war-on-terror-icon_512x512.png" width="80"><br><strong>War on Terror</strong><br><code>war-on-terror</code><br>2001-Present</td>
+<td></td>
+</tr>
+</table>
+
+## Notable Organizations by War Period
+
+| War Period | Organizations Founded |
+|-----------|----------------------|
+| American Revolution | DAR (Daughters of the American Revolution), SAR (Sons of the American Revolution) |
+| War of 1812 | General Society of the War of 1812 |
+| Mexican-American War | Aztec Club of 1847 |
+| Civil War | SUV (Sons of Union Veterans), MOLLUS, UDC |
+| Spanish-American War | VFW (Veterans of Foreign Wars) |
+| World War I | American Legion, DAV, FRA |
+| World War II | AMVETS, JWV (Jewish War Veterans) |
+| Korean War | KWVA (Korean War Veterans Association) |
+| Vietnam War | VVA (Vietnam Veterans of America) |
+| Gulf War | — |
+| War on Terror | IAVA, WWP (Wounded Warrior Project) |
 
 ## How It Works
 
