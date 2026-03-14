@@ -27,19 +27,19 @@ AVSOPS categorizes every veteran service organization by the **war era in which 
 
 ## Notable Organizations by War Period
 
-| War Period | Organizations Founded |
-|-----------|----------------------|
-| American Revolution | DAR (Daughters of the American Revolution), SAR (Sons of the American Revolution) |
-| War of 1812 | General Society of the War of 1812 |
-| Mexican-American War | Aztec Club of 1847 |
-| Civil War | SUV (Sons of Union Veterans), MOLLUS, UDC |
-| Spanish-American War | VFW (Veterans of Foreign Wars) |
-| World War I | American Legion, DAV, FRA |
-| World War II | AMVETS, JWV (Jewish War Veterans) |
-| Korean War | KWVA (Korean War Veterans Association) |
-| Vietnam War | VVA (Vietnam Veterans of America) |
-| Gulf War | — |
-| War on Terror | IAVA, WWP (Wounded Warrior Project) |
+| | War Period | Organizations Founded |
+|---|-----------|----------------------|
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-american-revolution-icon_512x512.png" width="32"> | American Revolution | DAR (Daughters of the American Revolution), SAR (Sons of the American Revolution) |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-war-of-1812-icon_512x512.png" width="32"> | War of 1812 | General Society of the War of 1812 |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-mexican-american-war-icon_512x512.png" width="32"> | Mexican-American War | Aztec Club of 1847 |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-civil-war-icon_512x512.png" width="32"> | Civil War | SUV (Sons of Union Veterans), MOLLUS, UDC |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-spanish-american-war-icon_512x512.png" width="32"> | Spanish-American War | VFW (Veterans of Foreign Wars) |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-world-war-1-icon_512x512.png" width="32"> | World War I | American Legion, DAV, FRA |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-world-war-2-icon_512x512.png" width="32"> | World War II | AMVETS, JWV (Jewish War Veterans) |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-korean-war-icon_512x512.png" width="32"> | Korean War | KWVA (Korean War Veterans Association) |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-vietnam-war-icon_512x512.png" width="32"> | Vietnam War | VVA (Vietnam Veterans of America) |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-gulf-war-icon_512x512.png" width="32"> | Gulf War | — |
+| <img src="https://avsops.com/images/wars/icons_wars/AVSOPS-war-on-terror-icon_512x512.png" width="32"> | War on Terror | IAVA, WWP (Wounded Warrior Project) |
 
 ## How It Works
 
