@@ -37,4 +37,4 @@ This repository contains **12,000+ veteran service organizations** as open CSV d
 - Website: [avsops.com](https://avsops.com)
 - State data (CVSOs): [AVSOPS/cvso-state-data](https://github.com/AVSOPS/cvso-state-data)
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to use with attribution
-- Contact: ed@avsops.com
+- Contact: avsopsorg@gmail.com
